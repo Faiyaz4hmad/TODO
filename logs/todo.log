@@ -1,0 +1,263 @@
+INFO 2025-12-26 10:09:37,005 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:37,005 views Database initialized successfully
+INFO 2025-12-26 10:09:58,084 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,085 views Database initialized successfully
+INFO 2025-12-26 10:09:58,111 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,111 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,111 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,112 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,112 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,112 db_utils Deleted task with ID 1
+WARNING 2025-12-26 10:09:58,112 db_utils Task with ID 1 not found
+INFO 2025-12-26 10:09:58,113 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,113 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,113 db_utils Created task with ID 2
+INFO 2025-12-26 10:09:58,113 db_utils Retrieved 2 tasks from database
+INFO 2025-12-26 10:09:58,113 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,114 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,114 db_utils Updated task with ID 1
+INFO 2025-12-26 10:09:58,114 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,115 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,125 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,126 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,126 views API: Created task with ID 1
+INFO 2025-12-26 10:09:58,127 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:09:58,129 views API: Attempted to create task without title
+WARNING 2025-12-26 10:09:58,130 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:09:58,132 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:09:58,135 db_utils Task with ID 99999 not found for deletion
+WARNING 2025-12-26 10:09:58,136 views API: Task with ID 99999 not found for deletion
+WARNING 2025-12-26 10:09:58,136 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:09:58,138 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,139 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,141 db_utils Deleted task with ID 1
+INFO 2025-12-26 10:09:58,141 views API: Deleted task with ID 1
+WARNING 2025-12-26 10:09:58,142 db_utils Task with ID 1 not found
+INFO 2025-12-26 10:09:58,143 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,144 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,144 db_utils Created task with ID 2
+INFO 2025-12-26 10:09:58,152 db_utils Retrieved 2 tasks from database
+INFO 2025-12-26 10:09:58,152 views API: Retrieved 2 tasks
+INFO 2025-12-26 10:09:58,155 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:09:58,157 db_utils Task with ID 99999 not found
+WARNING 2025-12-26 10:09:58,158 views API: Task with ID 99999 not found
+WARNING 2025-12-26 10:09:58,158 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:09:58,160 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,161 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,162 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,163 views API: Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,164 db_utils Database table 'tasks' initialized successfully
+ERROR 2025-12-26 10:09:58,166 views API: Invalid JSON in request body
+WARNING 2025-12-26 10:09:58,167 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:09:58,168 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:09:58,170 views API: Invalid status 'invalid_status' provided
+WARNING 2025-12-26 10:09:58,171 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:09:58,172 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:09:58,174 db_utils Task with ID 99999 not found for update
+WARNING 2025-12-26 10:09:58,174 views API: Task with ID 99999 not found for update
+WARNING 2025-12-26 10:09:58,175 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:09:58,176 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,177 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,179 db_utils Updated task with ID 1
+INFO 2025-12-26 10:09:58,179 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:09:58,179 views API: Updated task with ID 1
+INFO 2025-12-26 10:09:58,181 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,207 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:09:58,208 db_utils Created task with ID 1
+INFO 2025-12-26 10:09:58,210 db_utils Retrieved 1 tasks from database
+INFO 2025-12-26 10:10:59,091 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:10:59,100 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:10:59,100 views Database initialized successfully
+INFO 2025-12-26 10:11:11,106 db_utils Retrieved 0 tasks from database
+WARNING 2025-12-26 10:11:11,276 log Not Found: /favicon.ico
+ERROR 2025-12-26 10:11:47,258 db_utils Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:11:47,258 views API: Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:11:47,259 log Internal Server Error: /api/tasks/
+ERROR 2025-12-26 10:11:54,098 db_utils Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:11:54,098 views API: Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:11:54,099 log Internal Server Error: /api/tasks/
+ERROR 2025-12-26 10:12:20,091 db_utils Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:12:20,091 views API: Error creating task: not all arguments converted during string formatting
+ERROR 2025-12-26 10:12:20,092 log Internal Server Error: /api/tasks/
+INFO 2025-12-26 10:12:50,229 autoreload /home/faiyaz/Desktop/Todo/TODO/tasks/db_utils.py changed, reloading.
+INFO 2025-12-26 10:12:50,811 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:12:50,817 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:12:50,818 views Database initialized successfully
+INFO 2025-12-26 10:12:53,120 autoreload /home/faiyaz/Desktop/Todo/TODO/tasks/db_utils.py changed, reloading.
+INFO 2025-12-26 10:12:53,570 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:12:53,576 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:12:53,576 views Database initialized successfully
+INFO 2025-12-26 10:12:57,843 autoreload /home/faiyaz/Desktop/Todo/TODO/tasks/db_utils.py changed, reloading.
+INFO 2025-12-26 10:12:58,451 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:12:58,457 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:12:58,457 views Database initialized successfully
+INFO 2025-12-26 10:12:59,696 autoreload /home/faiyaz/Desktop/Todo/TODO/tasks/db_utils.py changed, reloading.
+INFO 2025-12-26 10:13:00,202 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:13:00,211 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:00,211 views Database initialized successfully
+INFO 2025-12-26 10:13:11,466 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:11,466 views Database initialized successfully
+INFO 2025-12-26 10:13:11,481 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:11,487 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:11,487 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:11,487 views API: Created task with ID 1
+INFO 2025-12-26 10:13:20,953 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,953 views Database initialized successfully
+INFO 2025-12-26 10:13:20,968 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,968 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,968 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,969 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,969 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,969 db_utils Deleted task with ID 1
+WARNING 2025-12-26 10:13:20,969 db_utils Task with ID 1 not found
+INFO 2025-12-26 10:13:20,970 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,970 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,970 db_utils Created task with ID 2
+INFO 2025-12-26 10:13:20,970 db_utils Retrieved 2 tasks from database
+INFO 2025-12-26 10:13:20,970 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,970 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,970 db_utils Updated task with ID 1
+INFO 2025-12-26 10:13:20,970 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,971 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,977 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,977 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,977 views API: Created task with ID 1
+INFO 2025-12-26 10:13:20,978 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:13:20,978 views API: Attempted to create task without title
+WARNING 2025-12-26 10:13:20,979 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:13:20,980 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:13:20,980 db_utils Task with ID 99999 not found for deletion
+WARNING 2025-12-26 10:13:20,980 views API: Task with ID 99999 not found for deletion
+WARNING 2025-12-26 10:13:20,981 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:13:20,981 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,981 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,982 db_utils Deleted task with ID 1
+INFO 2025-12-26 10:13:20,982 views API: Deleted task with ID 1
+WARNING 2025-12-26 10:13:20,982 db_utils Task with ID 1 not found
+INFO 2025-12-26 10:13:20,982 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,982 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,982 db_utils Created task with ID 2
+INFO 2025-12-26 10:13:20,985 db_utils Retrieved 2 tasks from database
+INFO 2025-12-26 10:13:20,985 views API: Retrieved 2 tasks
+INFO 2025-12-26 10:13:20,986 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:13:20,986 db_utils Task with ID 99999 not found
+WARNING 2025-12-26 10:13:20,986 views API: Task with ID 99999 not found
+WARNING 2025-12-26 10:13:20,987 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:13:20,987 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,987 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,988 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,988 views API: Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,988 db_utils Database table 'tasks' initialized successfully
+ERROR 2025-12-26 10:13:20,989 views API: Invalid JSON in request body
+WARNING 2025-12-26 10:13:20,989 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:13:20,989 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:13:20,990 views API: Invalid status 'invalid_status' provided
+WARNING 2025-12-26 10:13:20,990 log Bad Request: /api/tasks/
+INFO 2025-12-26 10:13:20,990 db_utils Database table 'tasks' initialized successfully
+WARNING 2025-12-26 10:13:20,991 db_utils Task with ID 99999 not found for update
+WARNING 2025-12-26 10:13:20,991 views API: Task with ID 99999 not found for update
+WARNING 2025-12-26 10:13:20,991 log Not Found: /api/tasks/99999/
+INFO 2025-12-26 10:13:20,992 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:20,992 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:20,992 db_utils Updated task with ID 1
+INFO 2025-12-26 10:13:20,992 db_utils Retrieved task with ID 1
+INFO 2025-12-26 10:13:20,992 views API: Updated task with ID 1
+INFO 2025-12-26 10:13:20,993 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:21,001 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:21,001 db_utils Created task with ID 1
+INFO 2025-12-26 10:13:21,001 db_utils Retrieved 1 tasks from database
+INFO 2025-12-26 10:13:27,700 autoreload /home/faiyaz/Desktop/Todo/TODO/tasks/db_utils.py changed, reloading.
+INFO 2025-12-26 10:13:28,135 autoreload Watching for file changes with StatReloader
+INFO 2025-12-26 10:13:28,143 db_utils Database table 'tasks' initialized successfully
+INFO 2025-12-26 10:13:28,143 views Database initialized successfully
+INFO 2025-12-26 10:14:03,172 db_utils Created task with ID 4
+INFO 2025-12-26 10:14:03,173 db_utils Retrieved task with ID 4
+INFO 2025-12-26 10:14:03,173 views API: Created task with ID 4
+INFO 2025-12-26 10:14:04,193 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 10:14:12,190 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 10:14:15,013 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 10:14:19,735 db_utils Updated task with ID 3
+INFO 2025-12-26 10:14:19,736 db_utils Retrieved task with ID 3
+INFO 2025-12-26 10:14:19,736 views API: Updated task with ID 3
+INFO 2025-12-26 10:14:20,754 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 11:24:33,828 db_utils Retrieved 4 tasks from database
+WARNING 2025-12-26 11:24:34,009 log Not Found: /favicon.ico
+INFO 2025-12-26 11:25:47,527 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 11:30:30,075 db_utils Retrieved 4 tasks from database
+WARNING 2025-12-26 11:30:30,293 log Not Found: /favicon.ico
+INFO 2025-12-26 11:30:41,199 db_utils Retrieved 4 tasks from database
+INFO 2025-12-26 11:35:55,396 db_utils Retrieved 4 tasks from database
+INFO 2026-01-28 02:34:00,801 autoreload Watching for file changes with StatReloader
+INFO 2026-01-28 02:34:00,815 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:34:00,816 views Database initialized successfully
+INFO 2026-01-28 02:34:05,150 db_utils Retrieved 4 tasks from database
+WARNING 2026-01-28 02:34:05,352 log Not Found: /favicon.ico
+INFO 2026-01-28 02:34:30,954 db_utils Retrieved 4 tasks from database
+INFO 2026-01-28 02:37:48,108 autoreload Watching for file changes with StatReloader
+INFO 2026-01-28 02:37:48,116 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:37:48,117 views Database initialized successfully
+INFO 2026-01-28 02:42:09,294 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,294 views Database initialized successfully.
+INFO 2026-01-28 02:42:09,309 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,309 db_utils Successfully added task: Test Task (ID: 1)
+INFO 2026-01-28 02:42:09,309 db_utils Retrieved task with ID 1
+INFO 2026-01-28 02:42:09,309 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,310 db_utils Successfully added task: Task to Delete (ID: 1)
+INFO 2026-01-28 02:42:09,310 db_utils Deleted task with ID 1
+WARNING 2026-01-28 02:42:09,310 db_utils Task with ID 1 not found
+INFO 2026-01-28 02:42:09,310 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,310 db_utils Successfully added task: Task 1 (ID: 1)
+INFO 2026-01-28 02:42:09,310 db_utils Successfully added task: Task 2 (ID: 2)
+INFO 2026-01-28 02:42:09,310 db_utils Retrieved 2 tasks from database
+INFO 2026-01-28 02:42:09,311 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,311 db_utils Successfully added task: Original Title (ID: 1)
+INFO 2026-01-28 02:42:09,311 db_utils Updated task with ID 1
+INFO 2026-01-28 02:42:09,311 db_utils Retrieved task with ID 1
+INFO 2026-01-28 02:42:09,312 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,317 db_utils Successfully added task: Test Task (ID: 1)
+INFO 2026-01-28 02:42:09,318 db_utils Retrieved task with ID 1
+INFO 2026-01-28 02:42:09,318 views API: Created task with ID 1
+INFO 2026-01-28 02:42:09,319 db_utils Database table 'tasks' initialized successfully
+WARNING 2026-01-28 02:42:09,319 views API: Attempted to create task without title
+WARNING 2026-01-28 02:42:09,320 log Bad Request: /api/tasks/
+INFO 2026-01-28 02:42:09,321 db_utils Database table 'tasks' initialized successfully
+WARNING 2026-01-28 02:42:09,321 db_utils Task with ID 99999 not found for deletion
+WARNING 2026-01-28 02:42:09,321 views API: Task with ID 99999 not found for deletion
+WARNING 2026-01-28 02:42:09,322 log Not Found: /api/tasks/99999/
+INFO 2026-01-28 02:42:09,322 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,322 db_utils Successfully added task: Task to Delete (ID: 1)
+INFO 2026-01-28 02:42:09,323 db_utils Deleted task with ID 1
+INFO 2026-01-28 02:42:09,323 views API: Deleted task with ID 1
+WARNING 2026-01-28 02:42:09,323 db_utils Task with ID 1 not found
+INFO 2026-01-28 02:42:09,323 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,324 db_utils Successfully added task: Task 1 (ID: 1)
+INFO 2026-01-28 02:42:09,324 db_utils Successfully added task: Task 2 (ID: 2)
+INFO 2026-01-28 02:42:09,324 db_utils Retrieved 2 tasks from database
+INFO 2026-01-28 02:42:09,324 views Fetched 2 tasks via API.
+INFO 2026-01-28 02:42:09,325 db_utils Database table 'tasks' initialized successfully
+WARNING 2026-01-28 02:42:09,328 db_utils Task with ID 99999 not found
+WARNING 2026-01-28 02:42:09,328 views Task 99999 wasn't found.
+WARNING 2026-01-28 02:42:09,328 log Not Found: /api/tasks/99999/
+INFO 2026-01-28 02:42:09,329 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,329 db_utils Successfully added task: Test Task (ID: 1)
+INFO 2026-01-28 02:42:09,330 db_utils Retrieved task with ID 1
+INFO 2026-01-28 02:42:09,330 views Looking up task ID: 1
+INFO 2026-01-28 02:42:09,330 db_utils Database table 'tasks' initialized successfully
+ERROR 2026-01-28 02:42:09,331 views API: Invalid JSON in request body
+WARNING 2026-01-28 02:42:09,331 log Bad Request: /api/tasks/
+INFO 2026-01-28 02:42:09,331 db_utils Database table 'tasks' initialized successfully
+WARNING 2026-01-28 02:42:09,332 views API: Invalid status 'invalid_status' provided
+WARNING 2026-01-28 02:42:09,332 log Bad Request: /api/tasks/
+INFO 2026-01-28 02:42:09,333 db_utils Database table 'tasks' initialized successfully
+WARNING 2026-01-28 02:42:09,333 db_utils Task with ID 99999 not found for update
+WARNING 2026-01-28 02:42:09,333 views API: Task with ID 99999 not found for update
+WARNING 2026-01-28 02:42:09,333 log Not Found: /api/tasks/99999/
+INFO 2026-01-28 02:42:09,334 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,334 db_utils Successfully added task: Original Title (ID: 1)
+INFO 2026-01-28 02:42:09,335 db_utils Updated task with ID 1
+INFO 2026-01-28 02:42:09,335 db_utils Retrieved task with ID 1
+INFO 2026-01-28 02:42:09,335 views API: Updated task with ID 1
+INFO 2026-01-28 02:42:09,336 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,343 db_utils Database table 'tasks' initialized successfully
+INFO 2026-01-28 02:42:09,343 db_utils Successfully added task: Task 1 (ID: 1)
+INFO 2026-01-28 02:42:09,344 db_utils Retrieved 1 tasks from database

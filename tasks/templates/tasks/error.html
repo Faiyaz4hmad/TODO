@@ -1,0 +1,14 @@
+{% extends 'tasks/base.html' %}
+
+{% block title %}Error - Todo List{% endblock %}
+
+{% block content %}
+<div class="error-container">
+    <div class="error-message">
+        <h2>⚠️ Error</h2>
+        <p>{{ error_message }}</p>
+        <a href="{% url 'task_list' %}" class="btn btn-primary">Go Back to Tasks</a>
+    </div>
+</div>
+{% endblock %}
+

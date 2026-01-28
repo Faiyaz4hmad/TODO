@@ -1,0 +1,170 @@
+{% extends 'tasks/base.html' %}
+
+{% block title %}Task List - Todo List{% endblock %}
+
+{% block content %}
+<div class="task-list-container">
+    <div class="header-section">
+        <h2>Your Tasks</h2>
+        <a href="{% url 'add_task' %}" class="btn btn-primary">+ Add New Task</a>
+    </div>
+    
+    <div id="message-container"></div>
+    
+    <div class="tasks-grid">
+        {% if tasks %}
+            {% for task in tasks %}
+            <div class="task-card" data-task-id="{{ task.id }}">
+                <div class="task-header">
+                    <h3 class="task-title">{{ task.title }}</h3>
+                    <span class="task-status status-{{ task.status }}">{{ task.status|title }}</span>
+                </div>
+                
+                {% if task.description %}
+                <p class="task-description">{{ task.description }}</p>
+                {% endif %}
+                
+                {% if task.due_date %}
+                <div class="task-due-date">
+                    <strong>Due:</strong> <span>{{ task.due_date }}</span>
+                </div>
+                {% endif %}
+                
+                <div class="task-meta">
+                    <small>Created: {{ task.created_at|slice:":10" }}</small>
+                </div>
+                
+                <div class="task-actions">
+                    <button class="btn btn-sm btn-edit" onclick="editTask({{ task.id }})">Edit</button>
+                    <button class="btn btn-sm btn-delete" onclick="deleteTask({{ task.id }})">Delete</button>
+                    {% if task.status != 'completed' %}
+                    <button class="btn btn-sm btn-complete" onclick="updateTaskStatus({{ task.id }}, 'completed')">Complete</button>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <div class="empty-state">
+                <p>No tasks yet. <a href="{% url 'add_task' %}">Create your first task!</a></p>
+            </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- Edit Task Modal -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Edit Task</h2>
+        <form id="editTaskForm">
+            <input type="hidden" id="editTaskId" name="task_id">
+            
+            <div class="form-group">
+                <label for="editTitle">Title *</label>
+                <input type="text" id="editTitle" name="title" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="editDescription">Description</label>
+                <textarea id="editDescription" name="description" rows="4"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="editDueDate">Due Date</label>
+                <input type="date" id="editDueDate" name="due_date">
+            </div>
+            
+            <div class="form-group">
+                <label for="editStatus">Status</label>
+                <select id="editStatus" name="status">
+                    <option value="pending">Pending</option>
+                    <option value="in_progress">In Progress</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+            
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Update Task</button>
+                <button type="button" class="btn btn-secondary" onclick="closeEditModal()">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Load task data for editing
+    function editTask(taskId) {
+        fetch(`/api/tasks/${taskId}/`)
+            .then(response => response.json())
+            .then(data => {
+                if (data.task) {
+                    const task = data.task;
+                    document.getElementById('editTaskId').value = task.id;
+                    document.getElementById('editTitle').value = task.title;
+                    document.getElementById('editDescription').value = task.description || '';
+                    document.getElementById('editDueDate').value = task.due_date || '';
+                    document.getElementById('editStatus').value = task.status;
+                    document.getElementById('editModal').style.display = 'block';
+                } else {
+                    showMessage('Task not found', 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showMessage('Failed to load task', 'error');
+            });
+    }
+    
+    function closeEditModal() {
+        document.getElementById('editModal').style.display = 'none';
+    }
+    
+    // Handle edit form submission
+    document.getElementById('editTaskForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const taskId = document.getElementById('editTaskId').value;
+        const formData = {
+            title: document.getElementById('editTitle').value,
+            description: document.getElementById('editDescription').value,
+            due_date: document.getElementById('editDueDate').value,
+            status: document.getElementById('editStatus').value
+        };
+        
+        fetch(`/api/tasks/${taskId}/`, {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(formData)
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.task) {
+                showMessage('Task updated successfully!', 'success');
+                closeEditModal();
+                setTimeout(() => location.reload(), 1000);
+            } else {
+                showMessage(data.error || 'Failed to update task', 'error');
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            showMessage('Failed to update task', 'error');
+        });
+    });
+    
+    // Close modal when clicking outside
+    window.onclick = function(event) {
+        const modal = document.getElementById('editModal');
+        if (event.target == modal) {
+            closeEditModal();
+        }
+    }
+    
+    // Close button
+    document.querySelector('.close').onclick = closeEditModal;
+</script>
+{% endblock %}
+
